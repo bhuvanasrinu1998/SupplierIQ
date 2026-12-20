@@ -1,0 +1,6 @@
+{
+  "name": "SupplierIQ",
+  "description": "AI-Powered Accounts Payable Investigation and Resolution Intelligence with Hindsight Organisational Memory",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
