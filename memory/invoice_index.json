@@ -1,0 +1,16 @@
+{
+  "abc metals|inv-test-001": {
+    "case_id": "134ef319b209d0c5",
+    "supplier": "ABC Metals",
+    "invoice_number": "INV-TEST-001",
+    "invoice_date": null,
+    "source": "Previously stored investigation"
+  },
+  "abc metals|inv-test-002": {
+    "case_id": "1b4edf3150733f45",
+    "supplier": "ABC Metals",
+    "invoice_number": "INV-TEST-002",
+    "invoice_date": null,
+    "source": "Local persistent invoice index"
+  }
+}
